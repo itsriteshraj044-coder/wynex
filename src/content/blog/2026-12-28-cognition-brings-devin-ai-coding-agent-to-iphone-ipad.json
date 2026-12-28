@@ -1,0 +1,26 @@
+{
+  "title": "Cognition Brings Devin AI Coding Agent to iPhone and iPad: What You Need to Know",
+  "slug": "cognition-brings-devin-ai-coding-agent-to-iphone-ipad",
+  "excerpt": "Cognition has brought its AI coding assistant Devin to the iPhone and iPad, allowing developers to manage coding sessions and review pull requests on the go.",
+  "metaDescription": "Cognition brings its AI coding agent Devin to iPhone and iPad. Learn what the mobile release means for developers and businesses.",
+  "keywords": [
+    "Devin AI coding agent",
+    "Cognition Devin iPhone iPad",
+    "AI coding assistant mobile app",
+    "review pull requests on phone",
+    "Devin Pro Max pricing",
+    "AI software development"
+  ],
+  "category": "AI",
+  "tags": [
+    "Devin",
+    "AI Agents",
+    "Mobile Development"
+  ],
+  "readTime": "5 min",
+  "content": "Cognition just shipped its AI software engineer, Devin, to the iPhone and iPad, according to TechCrunch. That shifts Devin from a browser tab straight to your phone. Instead of babysitting an agent in a desktop terminal, you can steer tasks and check repo runs while away from your desk.\n\n## What was announced — the key facts, clearly\n\nCognition, backed by Founders Fund, General Catalyst, and Andreessen Horowitz at a $78 billion valuation, rolled out Devin on the App Store after running a waitlisted beta since September 28.\n\n* **Cloud execution:** Devin runs on remote servers. Close the app or lose connection, and the job keeps running.\n* **Interactive push alerts:** You get pinged the second an agent hits a blocker and needs a human decision.\n* **Mobile PR review:** Check diffs, inspect modified files, and merge pull requests directly on iOS and iPadOS.\n* **Voice sessions:** Speak instructions out loud to redirect an active agent when typing isn't practical.\n\n## What's new — what changed or how it compares\n\nMost coding assistants anchor you to VS Code or a local terminal. Devin treats mobile management as asynchronous supervision. You aren't writing code on glass; you're directing a team of background bots.\n\n* **The \"Needs\" screen:** Centralizes every blocker across your sessions, flagging PRs and questions waiting on your input.\n* **Android presence:** In typical Cognition fashion, Devin actually built the Android version itself, which is now in open testing on Google Play.\n* **Tiered pricing:** The app is free to install. In-app purchases run $25.99 a month for Devin Pro and $259.99 for Max, priced slightly higher than web subscriptions to offset App Store fees.\n\n## What it means for businesses and developers — practical impact\n\nIn agency engineering work, project delays rarely come from writing initial boilerplate. They happen when background runs stall waiting for a senior engineer's review. Being able to unblock a test run or approve a patch from your phone cuts hours of idle latency. We saw a similar shift when [Things integrated with ChatGPT and Claude via MCP](/blog/things-app-mcp-integration-chatgpt-claude)—tools work better when systems handle the background work and only ping you to make the call.\n\n* **Fewer blocked branches:** Approve a dependency patch or migration right when the notification hits your screen.\n* **Faster delivery cycles:** Tasks churn non-stop in the cloud, trimming down waiting time between iterations.\n* **Supervision at scale:** A lead developer can manage three or four parallel tasks simultaneously without sitting in front of dual monitors.\n\n## How to try it or prepare — concrete next steps\n\nRunning autonomous agents from your pocket requires clear boundaries so you don't ship broken code on a whim.\n\n* **Download and test:** Install the app from the App Store and test Pro or Max based on your compute quota.\n* **Filter push alerts:** Set strict notification rules so your phone rings only for blocked sessions and merge requests.\n* **Lock down merge protocols:** Define hard repository rules. Devin's output must pass automated CI runs before anyone taps merge on mobile.\n\n## The takeaway\n\nDevin on iOS unhooks autonomous coding from desktop workstations. You don't have to watch progress bars anymore. Spin up the task, let the agent write the code, and review the diff on the move.\n\n## Source\n\n- [TechCrunch — Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)",
+  "id": "cognition-brings-devin-ai-coding-agent-to-iphone-ipad",
+  "date": "2026-12-28",
+  "author": "Wynex Editorial",
+  "image": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=70"
+}
